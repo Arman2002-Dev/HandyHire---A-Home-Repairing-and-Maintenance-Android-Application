@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    tools:context=".JobPosting">
+
+    <LinearLayout
+        android:id="@+id/mainHeader"
+        android:padding="40dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#6C22A6"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="New Job"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:textSize="30dp"
+            android:fontFamily="@font/poppins"
+            android:textStyle="bold"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Posting"
+            android:textAlignment="center"
+            android:textSize="30dp"
+            android:textColor="@color/white"
+            android:fontFamily="@font/poppins"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/jobPostingData"
+        android:layout_below="@+id/mainHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginTop="30dp"
+        android:orientation="vertical"
+        android:padding="15dp">
+
+        <EditText
+            android:id="@+id/jobTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Title"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/edit_text_backgound"
+            android:padding="15dp"
+            android:fontFamily="@font/poppins"
+            android:textColor="#6C22A6"
+            android:inputType="textPersonName"/>
+
+        <EditText
+            android:id="@+id/jobPrice"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Budget"
+            android:background="@drawable/edit_text_backgound"
+            android:padding="15dp"
+            android:fontFamily="@font/poppins"
+            android:textColor="#6C22A6"
+            android:inputType="textEmailAddress"/>
+
+        <EditText
+            android:id="@+id/regPhone"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Phone No"
+            android:background="@drawable/edit_text_backgound"
+            android:padding="15dp"
+            android:fontFamily="@font/poppins"
+            android:textColor="#6C22A6"
+            android:inputType="phone"/>
+
+        <EditText
+            android:id="@+id/jobDecription"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Description"
+            android:background="@drawable/edit_text_backgound"
+            android:padding="15dp"
+            android:fontFamily="@font/poppins"
+            android:textColor="#6C22A6"/>
+
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/jobPostButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/jobPostingData"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="15dp">
+
+        <Button
+            android:id="@+id/jobPostBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/buttons"
+            android:fontFamily="@font/poppins"
+            android:letterSpacing="0.5"
+            android:text="Post Job"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true">
+
+        <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/bottomNavigation"
+            android:background="@drawable/bottom_navigation"
+            android:fontFamily="@font/poppins"
+            app:menu="@menu/bottom_navigation_menu"
+            app:itemIconSize="30dp"
+            app:itemIconTint="@color/white"
+            app:labelVisibilityMode="unlabeled"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

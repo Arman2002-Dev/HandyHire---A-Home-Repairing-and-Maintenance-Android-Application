@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.HandyHire"
+        tools:targetApi="31">
+        <activity
+            android:name=".NotificationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ViewReviewsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ReviewActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AIChatActivity"
+            android:exported="false" />
+
+        <service
+            android:name=".MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <activity
+            android:name=".ChatActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ChatListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HireMe"
+            android:exported="false" />
+        <activity
+            android:name=".ProposalsView"
+            android:exported="false" />
+        <activity
+            android:name=".ProposalForm"
+            android:exported="false" />
+        <activity
+            android:name=".EditProfile"
+            android:exported="false" />
+        <activity
+            android:name=".JobsList"
+            android:exported="false" />
+        <activity
+            android:name=".AddServices"
+            android:exported="false" />
+        <activity
+            android:name=".SPJobListing"
+            android:exported="false" />
+        <activity
+            android:name=".SPMechenic"
+            android:exported="false" />
+        <activity
+            android:name=".SPSweeper"
+            android:exported="false" />
+        <activity
+            android:name=".SPCook"
+            android:exported="false" />
+        <activity
+            android:name=".SPConstruction"
+            android:exported="false" />
+        <activity
+            android:name=".SPElectrician"
+            android:exported="false" />
+        <activity
+            android:name=".SPPlumber"
+            android:exported="false" />
+        <activity
+            android:name=".ServiceProvider"
+            android:exported="false" />
+        <activity
+            android:name=".Profile"
+            android:exported="false" />
+        <activity
+            android:name=".JobPosting"
+            android:exported="false" />
+        <activity
+            android:name=".PassCodeSeekerValidation"
+            android:exported="false" />
+        <activity
+            android:name=".PassCode"
+            android:exported="false" />
+        <activity
+            android:name=".PassCodeCreationSeeker"
+            android:exported="false" />
+        <activity
+            android:name=".PassCodeCreation"
+            android:exported="false" />
+        <activity
+            android:name=".Mechenic"
+            android:exported="false" />
+        <activity
+            android:name=".Sweeper"
+            android:exported="false" />
+        <activity
+            android:name=".Construction"
+            android:exported="false" />
+        <activity
+            android:name=".Cook"
+            android:exported="false" />
+        <activity
+            android:name=".Electrician"
+            android:exported="false" />
+        <activity
+            android:name=".Plumber"
+            android:exported="false" />
+        <activity
+            android:name=".ServiceSeeker"
+            android:exported="false" />
+        <activity
+            android:name=".Register"
+            android:exported="false" />
+        <activity
+            android:name=".Login"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+    </application>
+
+</manifest>

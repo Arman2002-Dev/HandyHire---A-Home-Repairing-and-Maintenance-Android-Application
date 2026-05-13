@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="#FFFFFF"
+    android:padding="16dp"
+    android:id="@+id/main"
+    tools:context=".PassCode">
+
+    <!-- Title Text -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Passcode Validation"
+        android:textColor="#6C22FF"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="32dp" />
+
+    <!-- Subtitle Text -->
+    <TextView
+        android:id="@+id/tvSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Put Your Pass Code To Proceed Further"
+        android:textColor="#999999"
+        android:textSize="16sp"
+        android:layout_below="@id/tvTitle"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp" />
+
+    <!-- Linear Layout for Passcode Input -->
+    <LinearLayout
+        android:id="@+id/llPasscodeInput"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="48dp">
+
+        <!-- Input for each digit of the passcode -->
+        <EditText
+            android:id="@+id/etDigit1"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:background="@drawable/edit_text_backgound"
+            android:gravity="center"
+            android:inputType="numberPassword"
+            android:textColor="#6C22FF"
+            android:textSize="24sp"
+            android:maxLength="1"
+            android:layout_margin="4dp" />
+
+        <EditText
+            android:id="@+id/etDigit2"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:background="@drawable/edit_text_backgound"
+            android:gravity="center"
+            android:inputType="numberPassword"
+            android:textColor="#6C22FF"
+            android:textSize="24sp"
+            android:maxLength="1"
+            android:layout_margin="4dp" />
+
+        <EditText
+            android:id="@+id/etDigit3"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:background="@drawable/edit_text_backgound"
+            android:gravity="center"
+            android:inputType="numberPassword"
+            android:textColor="#6C22FF"
+            android:textSize="24sp"
+            android:maxLength="1"
+            android:layout_margin="4dp" />
+
+        <EditText
+            android:id="@+id/etDigit4"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:background="@drawable/edit_text_backgound"
+            android:gravity="center"
+            android:inputType="numberPassword"
+            android:textColor="#6C22FF"
+            android:textSize="24sp"
+            android:maxLength="1"
+            android:layout_margin="4dp" />
+    </LinearLayout>
+
+    <!-- Confirm Button -->
+    <Button
+        android:id="@+id/btnConfirm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Validate Passcode"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/buttons"
+        android:layout_below="@id/llPasscodeInput"
+        android:layout_marginTop="32dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"
+        android:textStyle="bold"
+        android:padding="16dp"
+        android:gravity="center" />
+
+</RelativeLayout>

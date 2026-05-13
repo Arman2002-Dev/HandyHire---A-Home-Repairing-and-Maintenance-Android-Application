@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "60181288131",
+    "project_id": "handy-hire-4a855",
+    "storage_bucket": "handy-hire-4a855.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:60181288131:android:74d76669ff5522c5093e76",
+        "android_client_info": {
+          "package_name": "com.example.handyhire"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBULPqlflCOGWBvMuwJ8awo9O9d2VtnjGU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

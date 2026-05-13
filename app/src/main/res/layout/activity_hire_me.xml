@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    tools:context=".HireMe">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Apply Job"
+        android:textAlignment="center"
+        android:textSize="20dp"/>
+
+    <!-- Pre-filled fields -->
+    <EditText
+        android:layout_marginTop="20dp"
+        android:id="@+id/jobTitleField"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Job Title"
+        android:enabled="false" />
+
+    <EditText
+        android:id="@+id/jobEmailField"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Job Email"
+        android:enabled="false" />
+
+    <EditText
+        android:id="@+id/jobPhoneField"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Job Phone"
+        android:enabled="false" />
+
+    <!-- Fields for user input -->
+    <EditText
+        android:id="@+id/userBudgetField"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Your Budget"
+        android:inputType="numberDecimal" />
+
+    <EditText
+        android:id="@+id/userDescriptionField"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Your Description"
+        android:inputType="textMultiLine"
+        android:minLines="3" />
+
+    <!-- Submit button -->
+    <Button
+        android:id="@+id/submitButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Submit Proposal"
+        android:layout_marginTop="16dp" />
+</LinearLayout>
